@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Atlas Bank PLC — Sample XBRL Instance Document (31 December 2024) -->
+<xbrli:xbrl
+  xmlns:xbrli="http://www.xbrl.org/2003/instance"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:finrep="http://xbrl-validator.example/taxonomy/finrep"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217">
+
+  <link:schemaRef xlink:type="simple" xlink:href="../taxonomy/finrep_taxonomy.xsd"/>
+
+  <xbrli:context id="C_BS_20241231">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.gleif.org/lei">213800TOWXBC3PITL322</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period><xbrli:instant>2024-12-31</xbrli:instant></xbrli:period>
+  </xbrli:context>
+
+  <xbrli:context id="C_PL_2024">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.gleif.org/lei">213800TOWXBC3PITL322</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2024-01-01</xbrli:startDate>
+      <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+
+  <xbrli:unit id="EUR"><xbrli:measure>iso4217:EUR</xbrli:measure></xbrli:unit>
+  <xbrli:unit id="PURE"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit>
+
+  <!-- Metadata -->
+  <finrep:ReportingEntityName contextRef="C_BS_20241231">Atlas Bank PLC</finrep:ReportingEntityName>
+  <finrep:LegalEntityIdentifier contextRef="C_BS_20241231">213800TOWXBC3PITL322</finrep:LegalEntityIdentifier>
+
+  <!-- Balance Sheet — EUR millions -->
+  <finrep:CashAndCentralBankReserves contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">2850000000</finrep:CashAndCentralBankReserves>
+  <finrep:LoansAndAdvancesToCustomers contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">28400000000</finrep:LoansAndAdvancesToCustomers>
+  <finrep:DebtSecuritiesAndInvestments contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">7100000000</finrep:DebtSecuritiesAndInvestments>
+  <finrep:TotalAssets contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">45000000000</finrep:TotalAssets>
+
+  <finrep:CustomerDeposits contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">31200000000</finrep:CustomerDeposits>
+  <finrep:InterbankBorrowings contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">5800000000</finrep:InterbankBorrowings>
+  <finrep:TotalLiabilities contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">40900000000</finrep:TotalLiabilities>
+
+  <finrep:TotalEquity contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">4100000000</finrep:TotalEquity>
+
+  <!-- Income Statement -->
+  <finrep:NetInterestIncome contextRef="C_PL_2024" unitRef="EUR" decimals="-6">1250000000</finrep:NetInterestIncome>
+  <finrep:NetFeeAndCommissionIncome contextRef="C_PL_2024" unitRef="EUR" decimals="-6">380000000</finrep:NetFeeAndCommissionIncome>
+  <finrep:NetProfit contextRef="C_PL_2024" unitRef="EUR" decimals="-6">348000000</finrep:NetProfit>
+
+  <!-- Capital Ratios -->
+  <finrep:CommonEquityTier1Capital contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">3200000000</finrep:CommonEquityTier1Capital>
+  <finrep:RiskWeightedAssets contextRef="C_BS_20241231" unitRef="EUR" decimals="-6">22800000000</finrep:RiskWeightedAssets>
+  <finrep:CET1Ratio contextRef="C_BS_20241231" unitRef="PURE" decimals="4">0.1420</finrep:CET1Ratio>
+  <finrep:LCR contextRef="C_BS_20241231" unitRef="PURE" decimals="4">1.4200</finrep:LCR>
+  <finrep:NSFR contextRef="C_BS_20241231" unitRef="PURE" decimals="4">1.1800</finrep:NSFR>
+
+</xbrli:xbrl>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Financial Analyst</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="hidden">
+    <div class="spinner"></div>
+    <p>Analysing report with AI...</p>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>AI Financial Analyst</h1>
+        <p>Upload a bank financial report — AI extracts figures, detects anomalies, and answers your questions.</p>
+      </div>
+      <span class="badge">Powered by Claude</span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Upload Section -->
+    <section class="card" id="upload-section">
+      <h2>Upload Report</h2>
+      <div
+        id="drop-zone"
+        class="drop-zone"
+        ondragover="event.preventDefault(); this.classList.add('drag-over')"
+        ondragleave="this.classList.remove('drag-over')"
+        ondrop="handleDrop(event)"
+        onclick="document.getElementById('file-input').click()"
+      >
+        <div class="drop-icon">&#128196;</div>
+        <p>Drag &amp; drop your report here, or <strong>click to browse</strong></p>
+        <p class="hint">Supports: .pdf &nbsp;|&nbsp; .txt &nbsp;|&nbsp; .xbrl &nbsp;|&nbsp; .xml</p>
+      </div>
+      <input type="file" id="file-input" accept=".pdf,.txt,.xbrl,.xml" style="display:none" onchange="handleFileSelect(this)"/>
+
+      <div id="file-info" class="file-info hidden">
+        <span id="file-name-label"></span>
+        <button class="btn-primary" onclick="analyzeReport()">Analyse Report</button>
+      </div>
+      <div id="upload-error" class="error-msg hidden"></div>
+    </section>
+
+    <!-- Results Section (hidden until analysis runs) -->
+    <section id="results-section" class="hidden">
+
+      <!-- Entity Banner -->
+      <div class="entity-banner" id="entity-banner"></div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('summary')">Summary</button>
+        <button class="tab" onclick="switchTab('figures')">Key Figures</button>
+        <button class="tab" onclick="switchTab('anomalies')">
+          Anomalies <span id="anomaly-count" class="count-badge"></span>
+        </button>
+      </div>
+
+      <!-- Summary Tab -->
+      <div id="tab-summary" class="tab-content card">
+        <h2>Executive Summary</h2>
+        <ul id="summary-list" class="summary-list"></ul>
+      </div>
+
+      <!-- Figures Tab -->
+      <div id="tab-figures" class="tab-content card hidden">
+        <h2>Extracted Financial Figures</h2>
+        <table id="figures-table">
+          <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+          <tbody id="figures-tbody"></tbody>
+        </table>
+      </div>
+
+      <!-- Anomalies Tab -->
+      <div id="tab-anomalies" class="tab-content card hidden">
+        <h2>Anomalies &amp; Flags</h2>
+        <div id="anomalies-list"></div>
+      </div>
+
+    </section>
+
+    <!-- Q&A Section (shown after analysis) -->
+    <section id="qa-section" class="card hidden">
+      <h2>Ask a Question</h2>
+      <p class="hint">Ask anything about the report: "What is the CET1 ratio?", "Are there any capital concerns?", "Summarise the liquidity position."</p>
+      <div class="qa-input-row">
+        <input type="text" id="question-input" placeholder="Type your question..." onkeydown="if(event.key==='Enter') askQuestion()"/>
+        <button class="btn-primary" onclick="askQuestion()">Ask</button>
+      </div>
+      <div id="qa-answer" class="qa-answer hidden"></div>
+      <div id="qa-loading" class="hidden" style="text-align:center;padding:12px;color:#aaa;">Thinking...</div>
+    </section>
+
+  </main>
+
+  <footer>
+    AI Financial Analyst &nbsp;|&nbsp; Powered by Claude API &nbsp;|&nbsp; For demonstration purposes only
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

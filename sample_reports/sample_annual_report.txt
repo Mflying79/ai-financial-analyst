@@ -1,0 +1,131 @@
+ATLAS BANK PLC
+ANNUAL REPORT AND FINANCIAL STATEMENTS
+For the Year Ended 31 December 2024
+
+────────────────────────────────────────────────────────────────────────────
+CHAIRMAN'S STATEMENT
+────────────────────────────────────────────────────────────────────────────
+
+I am pleased to present the Annual Report and Financial Statements of Atlas Bank PLC
+for the financial year ended 31 December 2024. This year marked continued resilience
+in a challenging macroeconomic environment characterised by elevated interest rates,
+heightened geopolitical uncertainty, and tightening credit conditions across the
+European banking sector.
+
+Our core business performed well. Net interest income benefited from the higher rate
+environment, rising to EUR 1,250 million (2023: EUR 980 million), driven by improved
+lending margins in our retail and corporate banking franchises.
+
+────────────────────────────────────────────────────────────────────────────
+CONSOLIDATED BALANCE SHEET
+As at 31 December 2024 (EUR millions)
+────────────────────────────────────────────────────────────────────────────
+
+ASSETS
+  Cash and Central Bank Reserves                  2,850
+  Loans and Advances to Customers                28,400
+    of which: Retail Mortgages                   15,200
+    of which: SME Lending                         7,400
+    of which: Corporate Loans                     5,800
+  Debt Securities and Investments                 7,100
+  Financial Assets at Fair Value                  4,200
+  Other Assets                                      590
+  ─────────────────────────────────────────────────────
+  TOTAL ASSETS                                   45,000
+
+LIABILITIES
+  Customer Deposits                              31,200
+    of which: Retail Deposits                    26,700
+    of which: Corporate Deposits                  4,500
+  Interbank Borrowings                            5,800
+  Debt Securities Issued                          3,100
+  Other Liabilities                                 800
+  ─────────────────────────────────────────────────────
+  TOTAL LIABILITIES                              40,900
+
+EQUITY
+  Share Capital and Premium                       2,800
+  Retained Earnings                               1,000
+  Other Comprehensive Income                        300
+  ─────────────────────────────────────────────────────
+  TOTAL EQUITY                                    4,100
+  ─────────────────────────────────────────────────────
+  TOTAL LIABILITIES AND EQUITY                   45,000
+
+────────────────────────────────────────────────────────────────────────────
+CONSOLIDATED INCOME STATEMENT
+For the Year Ended 31 December 2024 (EUR millions)
+────────────────────────────────────────────────────────────────────────────
+
+  Net Interest Income                              1,250
+  Net Fee and Commission Income                      380
+  Trading Income                                     145
+  ─────────────────────────────────────────────────────
+  Total Operating Income                           1,775
+
+  Staff Costs                                       (540)
+  Administrative Expenses                           (220)
+  Depreciation and Amortisation                      (80)
+  ─────────────────────────────────────────────────────
+  Operating Expenses                                (840)
+
+  Operating Profit                                   935
+  Credit Impairment Charges                         (120)
+  Litigation Provision                              (365)
+  ─────────────────────────────────────────────────────
+  Profit Before Tax                                  450
+  Income Tax Expense                                (102)
+  ─────────────────────────────────────────────────────
+  NET PROFIT                                         348
+
+────────────────────────────────────────────────────────────────────────────
+CAPITAL ADEQUACY AND LIQUIDITY
+────────────────────────────────────────────────────────────────────────────
+
+Capital Ratios (Basel III / CRR, 31 December 2024):
+  Common Equity Tier 1 (CET1) Capital:    EUR 3,200 million
+  Total Risk-Weighted Assets (RWA):       EUR 22,800 million
+  CET1 Capital Ratio:                     14.2%   (minimum requirement: 4.5%)
+  Tier 1 Capital Ratio:                   14.2%   (minimum requirement: 6.0%)
+  Total Capital Ratio:                    14.2%   (minimum requirement: 8.0%)
+
+Liquidity Ratios:
+  Liquidity Coverage Ratio (LCR):         142%    (minimum requirement: 100%)
+  Net Stable Funding Ratio (NSFR):        118%    (minimum requirement: 100%)
+  High Quality Liquid Assets (HQLA):      EUR 7,100 million
+
+────────────────────────────────────────────────────────────────────────────
+RISK MANAGEMENT HIGHLIGHTS
+────────────────────────────────────────────────────────────────────────────
+
+Credit Risk: Non-Performing Loan (NPL) ratio stood at 2.3% (2023: 2.1%).
+The increase reflects stress in the SME segment due to higher financing costs.
+Coverage ratio (provisions / NPLs) remained robust at 68%.
+
+Litigation Risk: During Q3 2024, the Group recognised a provision of EUR 365 million
+in relation to legacy foreign exchange mis-selling claims. This provision is significant
+relative to operating profit and will be monitored closely by the Board's Risk Committee.
+The Group believes this fully covers the expected settlement range based on legal counsel
+advice, however the outcome remains uncertain.
+
+Market Risk: Value at Risk (VaR, 99%, 1-day) averaged EUR 28 million during 2024.
+The trading book remains well within Board-approved risk appetite limits.
+
+────────────────────────────────────────────────────────────────────────────
+REGULATORY REPORTING FRAMEWORK
+────────────────────────────────────────────────────────────────────────────
+
+Atlas Bank PLC is supervised by the European Central Bank (ECB) under the
+Single Supervisory Mechanism (SSM). Financial reporting is submitted quarterly
+to the ECB and national competent authority in accordance with:
+  - EBA FINREP (Regulation (EU) No 575/2013, ITS on Supervisory Reporting)
+  - EBA COREP (Capital Requirements Regulation, CRR Article 430)
+  - XBRL format per EBA XBRL Taxonomy v3.3
+
+Legal Entity Identifier (LEI): 213800TOWXBC3PITL322
+Reporting Currency: Euro (EUR)
+Reporting Entity: Atlas Bank PLC, Frankfurt am Main, Germany
+
+────────────────────────────────────────────────────────────────────────────
+END OF REPORT
+────────────────────────────────────────────────────────────────────────────
